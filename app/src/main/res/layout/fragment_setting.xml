@@ -1,0 +1,154 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/frameLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light"
+    tools:context=".presentation.setting.SettingFragment">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_setting"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="@string/settings"
+        app:titleTextColor="@android:color/white" />
+
+    <TextView
+        android:id="@+id/tv_options"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/system_options"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_setting"
+        android:layout_marginTop="64dp"
+        android:layout_marginStart="8dp"/>
+
+    <ImageView
+        android:id="@+id/ic_sort"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/sort_icon"
+        app:layout_constraintTop_toBottomOf="@+id/tv_options"
+        app:layout_constraintStart_toStartOf="@+id/tv_options"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_sort"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:text="@string/add_new_contacts_to_top"
+        app:layout_constraintTop_toTopOf="@+id/ic_sort"
+        app:layout_constraintBottom_toBottomOf="@+id/ic_sort"
+        app:layout_constraintStart_toEndOf="@+id/ic_sort"
+        android:layout_marginStart="8dp"/>
+
+    <Switch
+        android:id="@+id/st_sort"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ic_sort"
+        app:layout_constraintBottom_toBottomOf="@id/ic_sort"/>
+
+    <ImageView
+        android:id="@+id/ic_dark"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/dark_mode_icon"
+        app:layout_constraintTop_toBottomOf="@+id/ic_sort"
+        app:layout_constraintStart_toStartOf="@+id/tv_options"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_dark"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:text="@string/dark_mode"
+        app:layout_constraintTop_toTopOf="@+id/ic_dark"
+        app:layout_constraintBottom_toBottomOf="@+id/ic_dark"
+        app:layout_constraintStart_toEndOf="@+id/ic_dark"
+        android:layout_marginStart="8dp"/>
+
+    <Switch
+        android:id="@+id/st_dark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ic_dark"
+        app:layout_constraintBottom_toBottomOf="@id/ic_dark"/>
+
+    <ImageView
+        android:id="@+id/ic_language"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/language_icon"
+        app:layout_constraintTop_toBottomOf="@+id/ic_dark"
+        app:layout_constraintStart_toStartOf="@+id/tv_options"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_language"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:text="@string/app_language"
+        app:layout_constraintTop_toTopOf="@+id/ic_language"
+        app:layout_constraintBottom_toBottomOf="@+id/ic_language"
+        app:layout_constraintStart_toEndOf="@+id/ic_language"
+        android:layout_marginStart="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinner_language"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ic_language"
+        app:layout_constraintBottom_toBottomOf="@id/ic_language"
+        android:entries="@array/language_options" />
+
+    <View
+        android:id="@+id/line"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/darker_gray"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@+id/ic_language"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginVertical="24dp"/>
+
+    <ImageView
+        android:id="@+id/ic_delete"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/delete_icon"
+        app:layout_constraintTop_toBottomOf="@+id/line"
+        app:layout_constraintStart_toStartOf="@+id/tv_options"
+        android:layout_marginTop="24dp"/>
+
+    <ProgressBar
+        android:id="@+id/setting_progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_setting"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <TextView
+        android:id="@+id/tv_delete"
+        android:layout_width="0dp"
+        android:layout_height="24dp"
+        android:text="@string/delete_account"
+        android:layout_marginHorizontal="8dp"
+        app:layout_constraintTop_toTopOf="@+id/ic_delete"
+        app:layout_constraintBottom_toBottomOf="@+id/ic_delete"
+        app:layout_constraintStart_toEndOf="@+id/ic_delete"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:textAlignment="textStart" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

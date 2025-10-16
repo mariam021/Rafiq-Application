@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ElectricBackgroundStyle">
+        <item name="android:background">@drawable/electric_background</item>
+    </style>
+
+    <style name="RoundedButtonStyle">
+        <item name="android:background">@drawable/rounded_button</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="RoundedBackground">
+        <item name="background">@drawable/rounded_background</item>
+        <item name="android:textColor">@color/gray</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="AppPopupMenu" parent="Widget.Material3.PopupMenu.Overflow">
+        <item name="android:popupBackground">@color/light</item>
+    </style>
+</resources>

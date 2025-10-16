@@ -1,0 +1,21 @@
+<resources>
+    <style name="Base.Theme.Vision" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="popupMenuStyle">@style/AppPopupMenu</item>
+    </style>
+
+    <style name="Theme.Vision" parent="Base.Theme.Vision" />
+
+    <style name="FabStyle" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">50%</item>
+        <item name="iconTint">@color/white</item>
+        <item name="iconTintMode">multiply</item>
+    </style>
+
+    <style name="ToolbarIconStyle" parent="Widget.MaterialComponents.Toolbar">
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/white</item>
+        <item name="android:tint">@color/white</item>
+        <item name="navigationIconTint">@color/white</item>
+    </style>
+</resources>

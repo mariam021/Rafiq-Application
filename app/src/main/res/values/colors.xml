@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core colors -->
+    <color name="black">#FF121212</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#FFB8B8B8</color>
+
+    <!-- Primary colors -->
+    <color name="primary1">#FF37B6C2</color>
+    <color name="primary2">#FF088294</color>
+
+    <!-- Surface colors for light and dark modes -->
+    <color name="light">#FFF2F8FC</color>
+    <color name="surface_dark">#FF121212</color>
+
+    <!-- On-surface colors for text/icons -->
+    <color name="dark">#FF071952</color>
+    <color name="on_surface_dark">#FFE0E0E0</color>
+
+    <!-- Error and accent colors -->
+    <color name="error">#FFB00020</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="field_background_dark">#3f3f3f</color>
+    <color name="add_phone_number_color_dark">#a1c6ce</color>
+</resources>
